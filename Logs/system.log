@@ -1033,3 +1033,16 @@
 30-11-2026 14:17:45 | INFO     | Task02.js:236 | Adding Email Send Data.
 30-11-2026 14:17:45 | INFO     | Task02.js:243 | =========== Task 02 Stopped.=============
 30-11-2026 14:17:45 | INFO     | Task02.js:244 | ===== EMAIL SYSTEM STOPPED =====
+30-11-2026 17:39:22 | INFO     | service.js:235 | ===== EMAIL SYSTEM STARTED =====
+30-11-2026 17:39:22 | INFO     | service.js:238 | .env file is loaded
+30-11-2026 17:39:23 | INFO     | service.js:248 | Calendar module's main_() is running
+30-11-2026 17:39:24 | INFO     | service.js:256 | custom events fetched from Google Sheet
+30-11-2026 17:39:24 | INFO     | service.js:176 | Today's festivals loaded
+30-11-2026 17:39:24 | INFO     | Task01.js:223 | =========== Task 01 is Running.=============
+30-11-2026 17:39:24 | INFO     | Task01.js:227 | Fetching Data From Database.
+30-11-2026 17:39:24 | INFO     | Task01.js:134 | >> No Birthdays today.
+30-11-2026 17:39:24 | INFO     | Task01.js:241 | Nothing to add in Daily-Stats
+30-11-2026 17:39:24 | INFO     | Task01.js:261 | Recording worker run (Sheet-02).
+30-11-2026 17:39:24 | INFO     | Task01.js:270 | Adding Email Send Data.
+30-11-2026 17:39:24 | INFO     | Task01.js:277 | =========== Task 01 Stoped.=============
+30-11-2026 17:39:24 | INFO     | Task01.js:278 | ===== EMAIL SYSTEM STOPED =====
