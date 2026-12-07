@@ -203,3 +203,18 @@ Cleanup Time: 01-12-2026 07:41:16 PM IST
 07-12-2026 14:12:33 | INFO     | Task02.js:236 | Adding Email Send Data.
 07-12-2026 14:12:33 | INFO     | Task02.js:243 | =========== Task 02 Stopped.=============
 07-12-2026 14:12:33 | INFO     | Task02.js:244 | ===== EMAIL SYSTEM STOPPED =====
+07-12-2026 17:29:03 | INFO     | service.js:235 | ===== EMAIL SYSTEM STARTED =====
+07-12-2026 17:29:03 | INFO     | service.js:238 | .env file is loaded
+07-12-2026 17:29:03 | INFO     | service.js:248 | Calendar module's main_() is running
+07-12-2026 17:29:04 | INFO     | service.js:256 | custom events fetched from Google Sheet
+07-12-2026 17:29:04 | INFO     | service.js:176 | Today's festivals loaded
+07-12-2026 17:29:04 | INFO     | Task01.js:223 | =========== Task 01 is Running.=============
+07-12-2026 17:29:05 | INFO     | Task01.js:227 | Fetching Data From Database.
+07-12-2026 17:29:05 | INFO     | Task01.js:134 | >> No Birthdays today.
+07-12-2026 17:30:22 | INFO     | Task01.js:192 | Festival processed. Removing current festival.
+07-12-2026 17:30:22 | INFO     | Task01.js:205 | All festivals and custom events processed.
+07-12-2026 17:30:22 | INFO     | Task01.js:253 | Day-wise summary appended
+07-12-2026 17:30:22 | INFO     | Task01.js:261 | Recording worker run (Sheet-02).
+07-12-2026 17:30:23 | INFO     | Task01.js:270 | Adding Email Send Data.
+07-12-2026 17:30:23 | INFO     | Task01.js:277 | =========== Task 01 Stoped.=============
+07-12-2026 17:30:23 | INFO     | Task01.js:278 | ===== EMAIL SYSTEM STOPED =====
