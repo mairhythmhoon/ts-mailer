@@ -116,7 +116,7 @@ function extractMonthFromLine(
  * Scan every *.log file under logFolder, read last `tailLines` lines of each,
  * and return the most-voted month name (majority vote). Returns null if none.
  */
-export async function detectLogMonth(
+async function detectLogMonth(
   logFolder: string,
   tailLines = 20
 ): Promise<string | null> {
